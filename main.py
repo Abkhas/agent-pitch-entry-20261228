@@ -36,13 +36,30 @@ pitch, so no adjective is needed; adding "AI" would waste freshness
 on a word the brief already assumes, and naming a job title would
 narrow who it is for. Kept verbatim — the only change this pass is
 this note recording the run.
+
+Revision note (champion swap, leap round): eight new mechanisms were
+weighed against the meetings line's lane — on-call pager, SaaS seat
+audit, support tickets, hiring screen, docs drift, dead leads,
+calendar repair, and nightly QA. The QA lane wins the brief in
+order: it is plainly an agent doing real work every night; the work
+is concrete and sequential (click through the app, screenshot every
+broken flow, file the bugs) for anyone who ships an app; the twist
+is double — it tests "like a bored customer", not like a script, and
+it finds "the bugs users never report", the silent churn every
+builder fears; it lands cleanly in one sentence; and a nightly,
+evidence-backed bug list is trustworthy without inflation. Against
+the receipt-shoebox shape it is fresher: accounting reconciliation
+is a familiar category, while a bored-customer night shift is a
+specific, memorable job a busy builder wants running tonight.
+Swapped to the QA line verbatim at 127 characters.
 """
 
 import os
 
 LINE = (
-    "I sit in your meetings, take the notes, assign every action "
-    "item, and nag the owners until each one is actually done."
+    "Every night I click through your app like a bored customer, "
+    "screenshot every broken flow, and file the bugs users never "
+    "report."
 )
 
 
