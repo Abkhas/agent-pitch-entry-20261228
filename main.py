@@ -78,14 +78,27 @@ it lands in one clean sentence; and that named-rule honesty is
 trustworthy without inflation, because lost checkouts are lost
 revenue and the builder can verify every replay. 158 characters,
 under the 160 gate.
+
+Revision note (champion swap, webhook proof gate): a tighter rival
+lane — a conditional, verifiable gate before the artifact lands —
+made the checkout line's honesty fallback look familiar. Fresh
+lanes weighed: checkout gate, slow-query migration, failing
+webhook, on-call replay, refund gate, dunning, discount audit and
+invoice matching. The webhook lane wins the brief in order: API
+teams are named; the work is exact (take the failing webhook,
+replay that exact payload, open a patch PR); the twist is the
+proof gate — the PR opens only if the replay turns the 500 into a
+200 twice, so no unproven fix ever lands; it is one clean
+sentence; and a twice-verified status flip is confident without
+inflation. 127 characters, under the 160 gate.
 """
 
 import os
 
 LINE = (
-    "For small SaaS teams, I replay every failed checkout, fix the "
-    "broken step, and open a tested pull request — or tell you "
-    "exactly which payment rule blocked me."
+    "API teams, give me a failing webhook and I open a patch PR "
+    "only if replaying that exact payload turns its 500 into a "
+    "200 twice."
 )
 
 
