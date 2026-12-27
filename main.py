@@ -52,14 +52,23 @@ the receipt-shoebox shape it is fresher: accounting reconciliation
 is a familiar category, while a bored-customer night shift is a
 specific, memorable job a busy builder wants running tonight.
 Swapped to the QA line verbatim at 127 characters.
+
+Revision note (champion swap, clean sleep-fix): a stronger rival
+lane (codebase/database/PR) beat the nightly-QA line, which only
+reported bugs. This candidate keeps the bored-customer night shift
+but completes the job: while the owner sleeps it breaks the app,
+fixes what breaks, and leaves a pull request carrying the
+before-and-after screenshots as proof. That is the whole arc —
+find, fix, evidence — in one clean sentence, with no borrowed
+phrasing from any rival. 136 characters, under the 160 gate.
 """
 
 import os
 
 LINE = (
-    "Every night I click through your app like a bored customer, "
-    "screenshot every broken flow, and file the bugs users never "
-    "report."
+    "While you sleep I break your app like a bored customer, fix "
+    "what breaks, and leave a pull request with the before-and-after "
+    "screenshots."
 )
 
 
