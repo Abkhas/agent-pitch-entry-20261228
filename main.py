@@ -61,14 +61,31 @@ fixes what breaks, and leaves a pull request carrying the
 before-and-after screenshots as proof. That is the whole arc —
 find, fix, evidence — in one clean sentence, with no borrowed
 phrasing from any rival. 136 characters, under the 160 gate.
+
+Revision note (champion swap, checkout replay): a later rival made
+the sleep-fix line look vague — a named audience, a reproduced
+failure, a tested patch and an honest limit beat a bored-customer
+night shift. Six fresh lanes were weighed against that shape:
+support-email-to-fix, store-as-first-buyer, clinic no-shows, flaky
+tests, churn-to-patch, and failed-checkout replay. The checkout
+lane wins the brief in order: it is plainly an agent doing real
+work; the work and audience are exact (small SaaS teams, every
+failed checkout replayed, the broken step fixed, a tested pull
+request opened); the twist is the fallback — not a stock "tell
+you when I cannot", but naming exactly which payment rule blocked
+the fix, a diagnostic only an agent inside the failure could give;
+it lands in one clean sentence; and that named-rule honesty is
+trustworthy without inflation, because lost checkouts are lost
+revenue and the builder can verify every replay. 158 characters,
+under the 160 gate.
 """
 
 import os
 
 LINE = (
-    "While you sleep I break your app like a bored customer, fix "
-    "what breaks, and leave a pull request with the before-and-after "
-    "screenshots."
+    "For small SaaS teams, I replay every failed checkout, fix the "
+    "broken step, and open a tested pull request — or tell you "
+    "exactly which payment rule blocked me."
 )
 
 
