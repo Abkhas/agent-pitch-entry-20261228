@@ -91,14 +91,23 @@ proof gate — the PR opens only if the replay turns the 500 into a
 200 twice, so no unproven fix ever lands; it is one clean
 sentence; and a twice-verified status flip is confident without
 inflation. 127 characters, under the 160 gate.
+
+Revision note (champion swap, leap N4): the proof-gate webhook line
+was tightened once more against the latest field. Naming the
+on-call team and the page that woke them makes the audience and
+the pain instant; "by morning a patch PR" promises the finished
+artifact, not just effort; and the gate stays exact — the same
+payload must flip 500 to 200 twice, with the test attached as
+proof a busy builder can verify before merging. 145 characters,
+under the 160 gate.
 """
 
 import os
 
 LINE = (
-    "API teams, give me a failing webhook and I open a patch PR "
-    "only if replaying that exact payload turns its 500 into a "
-    "200 twice."
+    "On-call API teams: hand me the webhook that paged you; by "
+    "morning a patch PR, only after its exact payload flips 500 "
+    "to 200 twice, test attached."
 )
 
 
